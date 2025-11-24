@@ -1,0 +1,13 @@
+# Ignorar carpeta target (Maven/Java)
+target/
+
+# Ignorar archivos de configuración de IntelliJ/IDEA
+.idea/
+*.iml
+
+# Ignorar binarios/ejecutables
+*.exe
+*.class
+
+# Ignorar dependencias Node
+node_modules/
